@@ -1,0 +1,175 @@
+{
+  "country": "United States",
+  "data_year": 2026,
+  "conventional_only": true,
+  "macro_force": {
+    "active_personnel": 1333030,
+    "defense_budget_usd_billions_gfp": 831.5,
+    "total_aircraft": 13032,
+    "fighter_aircraft": 1791,
+    "aerial_tankers": 610,
+    "attack_helicopters": 1024,
+    "main_battle_tanks": 4666,
+    "self_propelled_artillery": 1521,
+    "mobile_rocket_projectors": 1731,
+    "aircraft_carriers": 11,
+    "destroyers": 83,
+    "submarines": 66,
+    "total_naval_vessels_gfp": 465,
+    "navy_vls_cells_csis": 9900,
+    "sources": [
+      "https://www.globalfirepower.com/countries-comparison-detail.php?country1=china&country2=united-states-of-america",
+      "https://blog.modeldiplomat.com/china-military-power-vs-us"
+    ]
+  },
+  "units": [
+    {
+      "id": "us_cvn",
+      "name": "Aircraft Carrier (Nimitz / Gerald R. Ford-class)",
+      "domain": "sea",
+      "fleet_count": 11,
+      "top_speed_kmh": 56,
+      "operational_range_km": "unlimited_nuclear",
+      "air_wing_capacity": 75,
+      "primary_role": "mobile_airbase_power_projection",
+      "self_defense": {
+        "essm_cells": 16,
+        "ram_missiles": 42,
+        "ciws_mounts": 3,
+        "intercept_range_km": 50
+      },
+      "radar": "AN/SPY-3 & AN/SPY-4 / SPY-6(V)3 AESA",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier",
+        "https://www.heritage.org/military-strength/assessment-us-military-power/us-navy"
+      ]
+    },
+    {
+      "id": "us_ddg",
+      "name": "Guided-Missile Destroyer (Arleigh Burke-class)",
+      "domain": "sea",
+      "fleet_count": 83,
+      "top_speed_kmh": 57,
+      "operational_range_km": 8100,
+      "vls_cells": 96,
+      "weapons": [
+        {"name": "BGM-109 Tomahawk", "role": "land_and_anti_ship_cruise", "range_km": 2500},
+        {"name": "RIM-174 SM-6", "role": "air_defense_and_anti_ship", "range_km": 460},
+        {"name": "RIM-161 SM-3", "role": "ballistic_missile_defense", "range_km": 1200},
+        {"name": "RIM-162 ESSM", "role": "point_air_defense", "range_km": 50},
+        {"name": "Mk 45 5-inch Gun", "role": "surface_gun", "range_km": 24}
+      ],
+      "radar": "AN/SPY-1D PESA / AN/SPY-6(V)1 AESA",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer",
+        "https://www.surflant.usff.navy.mil/Organization/Operational-Forces/Destroyers/Destroyer-Ship-Class-DDG-Info-Page/",
+        "https://www.globalmilitary.net/guides/us-missile-designations/"
+      ]
+    },
+    {
+      "id": "us_ssn",
+      "name": "Nuclear Attack Submarine (Virginia-class)",
+      "domain": "subsurface",
+      "fleet_count": 66,
+      "top_speed_kmh": 46,
+      "operational_range_km": "unlimited_nuclear",
+      "vls_cells": 12,
+      "vls_cells_block_v": 40,
+      "torpedo_tubes": 4,
+      "torpedo_room_capacity": 26,
+      "weapons": [
+        {"name": "UGM-109 Tomahawk", "role": "long_range_strike", "range_km": 2500},
+        {"name": "Mk 48 ADCAP Torpedo", "role": "anti_ship_and_asw", "range_km": 38}
+      ],
+      "stealth_signature": "very_low_acoustic",
+      "sources": [
+        "https://militarymachine.com/virginia-class-vs-yasen-submarine-comparison",
+        "https://en.wikipedia.org/wiki/United_States_Navy_ships"
+      ]
+    },
+    {
+      "id": "us_stealth_fighter",
+      "name": "Stealth Fighters (F-35 Lightning II & F-22 Raptor)",
+      "domain": "air",
+      "fleet_count_total_fighters": 1791,
+      "variants": {
+        "f22_raptor": {
+          "inventory": 183,
+          "top_speed_mach": 2.0,
+          "supercruise_mach": 1.5,
+          "combat_radius_km": 850,
+          "internal_air_to_air_load": 8,
+          "stealth_rcs": "very_low"
+        },
+        "f35_lightning_ii": {
+          "us_estimated_fleet": 700,
+          "top_speed_mach": 1.6,
+          "combat_radius_km": 1241,
+          "carrier_capable_variant": "F-35C",
+          "stealth_rcs": "very_low"
+        }
+      },
+      "weapons": [
+        {"name": "AIM-120D AMRAAM", "role": "air_to_air_bvr", "range_km": 160},
+        {"name": "AGM-158C LRASM", "role": "stealth_anti_ship", "range_km": 370},
+        {"name": "AGM-158B JASSM-ER", "role": "standoff_land_attack", "range_km": 1000}
+      ],
+      "sources": [
+        "https://www.flyjetify.com/fighter-jet-comparisons/f-22-vs-f-35",
+        "https://www.globalmilitary.net/guides/us-missile-designations/"
+      ]
+    },
+    {
+      "id": "us_tanker",
+      "name": "Aerial Refueling Tanker (KC-135 / KC-46A Pegasus)",
+      "domain": "air_support",
+      "fleet_count": 610,
+      "top_speed_kmh": 926,
+      "operational_range_km": 11830,
+      "fuel_capacity_kg": 94500,
+      "primary_role": "extends_fighter_and_strike_combat_radius",
+      "sources": [
+        "https://aerocorner.com/aircraft/boeing-kc-46-pegasus/",
+        "https://www.globalfirepower.com/countries-comparison-detail.php?country1=china&country2=united-states-of-america"
+      ]
+    },
+    {
+      "id": "us_sam_patriot",
+      "name": "Air & Missile Defense (MIM-104 Patriot PAC-2 / PAC-3 MSE)",
+      "domain": "land_air_defense",
+      "missiles_per_launcher_pac2": 4,
+      "missiles_per_launcher_pac3": 12,
+      "interceptor_speed_kmh": 6170,
+      "intercept_range_aircraft_km": 160,
+      "intercept_range_ballistic_km": 60,
+      "sources": [
+        "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+        "https://clashreport.com/defense/articles/patriot-missile-system-explained-i0dnvv5q4z8"
+      ]
+    },
+    {
+      "id": "us_ground_armor_fires",
+      "name": "Ground Armor & Rocket Artillery (M1A2 Abrams & M142 HIMARS)",
+      "domain": "land",
+      "m1a2_abrams": {
+        "fleet_count_total_tanks": 4666,
+        "top_speed_road_kmh": 67,
+        "top_speed_offroad_kmh": 40,
+        "operational_range_km": 426,
+        "main_gun": "120mm M256 smoothbore (40 rounds)",
+        "effective_gun_range_km": 4
+      },
+      "m142_himars": {
+        "fleet_count_total_rocket_launchers": 1731,
+        "top_speed_kmh": 94,
+        "operational_range_km": 480,
+        "pod_loadout": "6x GMLRS (92-150 km) OR 2x PrSM (500 km)"
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/M1_Abrams",
+        "https://en.wikipedia.org/wiki/M142_HIMARS",
+        "https://en.wikipedia.org/wiki/Precision_Strike_Missile"
+      ]
+    }
+  ]
+}
