@@ -1,0 +1,217 @@
+{
+  "country": "China",
+  "data_year": 2026,
+  "conventional_only": true,
+  "macro_force": {
+    "active_personnel": 2035000,
+    "defense_budget_usd_billions_gfp": 303.0,
+    "total_aircraft": 3529,
+    "fighter_aircraft": 1443,
+    "aerial_tankers": 9,
+    "attack_helicopters": 281,
+    "main_battle_tanks": 5870,
+    "self_propelled_artillery": 2940,
+    "mobile_rocket_projectors": 2770,
+    "aircraft_carriers": 3,
+    "destroyers": 53,
+    "submarines": 61,
+    "total_naval_vessels_gfp": 841,
+    "navy_vls_cells_csis": 4200,
+    "sources": [
+      "https://www.globalfirepower.com/countries-comparison-detail.php?country1=china&country2=united-states-of-america",
+      "https://blog.modeldiplomat.com/china-military-power-vs-us"
+    ]
+  },
+  "units": [
+    {
+      "id": "cn_cv",
+      "name": "Aircraft Carriers (Liaoning / Shandong / Type 003 Fujian)",
+      "domain": "sea",
+      "fleet_count": 3,
+      "top_speed_kmh": 56,
+      "operational_range_km": 18500,
+      "propulsion": "conventional_steam_turbines",
+      "air_wing_capacity_fujian": 50,
+      "launch_system_fujian": "EMALS_electromagnetic_catapults",
+      "self_defense": {
+        "type_1130_ciws": true,
+        "hhq_10_sam_ciws": true,
+        "anti_torpedo_tubes": 6
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Fujian",
+        "https://aerocorner.com/blog/how-fast-is-aircraft-carrier/"
+      ]
+    },
+    {
+      "id": "cn_ddg",
+      "name": "Guided-Missile Destroyers (Type 055 Renhai & Type 052D)",
+      "domain": "sea",
+      "fleet_count_total_destroyers": 53,
+      "type_055_active": 10,
+      "top_speed_kmh": 56,
+      "operational_range_km": 9300,
+      "vls_cells_type_055": 112,
+      "weapons": [
+        {
+          "name": "HHQ-9B",
+          "role": "long_range_air_defense",
+          "range_km": 260
+        },
+        {
+          "name": "YJ-18A",
+          "role": "supersonic_terminal_anti_ship",
+          "range_km": 540,
+          "range_note": "220-540 km (CSIS / Wikipedia); Mach 2.5-3.0 terminal"
+        },
+        {
+          "name": "YJ-21",
+          "role": "ship_launched_hypersonic_anti_ship_ballistic"
+        },
+        {
+          "name": "CJ-10",
+          "role": "land_attack_cruise"
+        },
+        {
+          "name": "HHQ-10 (24-cell) + Type 1130 CIWS",
+          "role": "point_defense"
+        }
+      ],
+      "radar": "Type 346B Dragon Eye dual-band AESA",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Type_055_destroyer",
+        "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Navy",
+        "https://missilethreat.csis.org/missile/yj-18/"
+      ]
+    },
+    {
+      "id": "cn_sub",
+      "name": "Attack Submarines (Type 093A/B Nuclear & Type 039A/B/C AIP)",
+      "domain": "subsurface",
+      "fleet_count_total_subs": 61,
+      "variants": {
+        "type_093_nuclear": {
+          "top_speed_kmh": 56,
+          "operational_range_km": "unlimited_nuclear",
+          "torpedo_tubes": 6,
+          "vls_cells_type_093b": 24
+        },
+        "type_039a_aip_diesel": {
+          "top_speed_kmh": 37,
+          "operational_range_km": 12000,
+          "torpedo_tubes": 6,
+          "weapons": [
+            "Yu-6 heavyweight torpedoes",
+            "YJ-18 anti-ship missiles"
+          ],
+          "stealth_signature": "quiet_aip_diesel_coastal_ambush"
+        }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Type_093_submarine",
+        "https://en.wikipedia.org/wiki/Type_039A/B/C_submarine",
+        "https://www.seaforces.org/marint/China-Navy-PLAN/Submarines/Type-039A-Yuan-class.htm"
+      ]
+    },
+    {
+      "id": "cn_stealth_fighter",
+      "name": "Stealth Fighters (Chengdu J-20 Mighty Dragon & Shenyang J-35)",
+      "domain": "air",
+      "fleet_count_total_fighters": 1443,
+      "variants": {
+        "j20_mighty_dragon": {
+          "estimated_fleet": "300-500",
+          "top_speed_kmh": 2130,
+          "ferry_range_km": 5930,
+          "internal_bvr_missiles": "4-6x PL-15",
+          "stealth_rcs": "low_observable_air_superiority",
+          "combat_radius_km_iiss_est": 1300,
+          "combat_radius_km_upper_est": 2000,
+          "combat_radius_km_sim_midpoint": 1500
+        },
+        "j35_carrier_stealth": {
+          "top_speed_kmh": 1911,
+          "carrier_capable": true,
+          "max_payload_kg": 8000
+        }
+      },
+      "weapons": [
+        {
+          "name": "PL-15",
+          "role": "air_to_air_bvr",
+          "range_km": 200,
+          "top_speed_mach": 5.0
+        }
+      ],
+      "sources": [
+        "https://aerocorner.com/aircraft/chengdu-j-20/",
+        "https://aerocorner.com/aircraft/shenyang-j-35/",
+        "https://en.wikipedia.org/wiki/PL-15",
+        "https://www.iiss.org/publications/strategic-dossiers/asia-pacific-regional-security-assessment-2024/chapter-6/",
+        "https://migflug.com/aircraft/j-20-mighty-dragon/"
+      ]
+    },
+    {
+      "id": "cn_asbm_rocket_force",
+      "name": "Anti-Ship Ballistic Missiles (DF-21D & DF-26B \u2014 PLA Rocket Force)",
+      "domain": "land_to_sea_strike",
+      "variants": {
+        "df21d_asbm": {
+          "range_km": 1500,
+          "max_speed_mach": 10,
+          "warhead_kg": 600,
+          "platform": "road_mobile_tel"
+        },
+        "df26_irbm_asbm": {
+          "range_km_csis": 4000,
+          "range_km_claimed": 5000,
+          "warhead_kg": "1200-1800",
+          "platform": "road_mobile_tel"
+        }
+      },
+      "primary_role": "a2ad_carrier_and_base_denial",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DF-21",
+        "https://missilethreat.csis.org/missile/dong-feng-26-df-26/",
+        "https://missilethreat.csis.org/china-launches-antiship-ballistic-missiles-in-test/"
+      ]
+    },
+    {
+      "id": "cn_sam_hq9",
+      "name": "Long-Range Air Defense (HQ-9 / HQ-9B / HQ-9C)",
+      "domain": "land_air_defense",
+      "missiles_per_launcher_hq9": 4,
+      "missiles_per_launcher_hq9c": 8,
+      "interceptor_speed_mach": 4.2,
+      "intercept_range_hq9_km": 120,
+      "intercept_range_hq9b_km": 260,
+      "ceiling_km": 50,
+      "sources": [
+        "https://en.wikipedia.org/wiki/HQ-9",
+        "https://military-history.fandom.com/wiki/HQ-9"
+      ]
+    },
+    {
+      "id": "cn_ground_armor_fires",
+      "name": "Ground Armor & Long-Range Rockets (Type 99A MBT & PHL-16 MLRS)",
+      "domain": "land",
+      "type_99a_mbt": {
+        "fleet_count_total_tanks": 5870,
+        "top_speed_road_kmh": 76,
+        "operational_range_km": 600,
+        "main_gun": "125mm smoothbore"
+      },
+      "phl16_mlrs": {
+        "fleet_count_total_rocket_launchers": 2770,
+        "platform": "wheeled_8x8",
+        "pod_loadout": "2 pods: 8x 370mm rockets OR 2x 750mm tactical missiles",
+        "max_range_km": 500
+      },
+      "sources": [
+        "https://military-history.fandom.com/wiki/Type_99_tank",
+        "https://thedefensepost.com/2025/07/15/m142-himars-guide/",
+        "https://www.globalfirepower.com/countries-comparison-detail.php?country1=china&country2=united-states-of-america"
+      ]
+    }
+  ]
+}
